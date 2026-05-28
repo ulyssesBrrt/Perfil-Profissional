@@ -1,0 +1,413 @@
+<!DOCTYPE html> <!-- EXERCÍCIO 1: Estrutura básica HTML -->
+
+<html lang="pt-BR">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- EXERCÍCIO 10: Meta tags -->
+    <meta name="description" content="Currículo simples em HTML">
+
+    <!-- EXERCÍCIO 10: Meta tags -->
+    <meta name="keywords" content="HTML, currículo, desenvolvedor">
+
+    <!-- EXERCÍCIO 10: Meta tags -->
+    <meta name="author" content="Ulysses Barreto">
+
+    <!-- EXERCÍCIO 1: Título da página -->
+    <title>Currículo - Ulysses Barreto</title>
+
+    <style>
+
+        body{
+            background-color: #111;
+            color: white;
+            font-family: Arial;
+            margin: 20px;
+        }
+
+        nav a{
+            color: #7fff6e;
+            text-decoration: none;
+            margin-right: 15px;
+        }
+
+        section{
+            margin-top: 30px;
+            margin-bottom: 30px;
+            border-bottom: 1px solid #7fff6e;
+            padding-bottom: 20px;
+        }
+
+        p{
+            color: #cccccc;
+        }
+
+        img{
+            width: 180px;
+        }
+
+        .imagem-estudo{
+            width: 400px;
+        }
+
+        table{
+            margin-top: 20px;
+        }
+
+        th, td{
+            border: 1px solid #444;
+            padding: 10px;
+        }
+
+        input, textarea{
+            margin-top: 10px;
+            width: 300px;
+        }
+
+        video{
+            width: 400px;
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <!-- EXERCÍCIO 8: Ancoragens / navegação interna -->
+    <nav>
+
+        <a href="#inicio">Início</a>
+
+        <a href="#formacao">Formação</a>
+
+        <a href="#habilidades">Habilidades</a>
+
+        <a href="#experiencias">Experiências</a>
+
+        <a href="#contato">Contato</a>
+
+    </nav>
+
+    <!-- EXERCÍCIO 8: Seção com id para ancoragem -->
+    <section id="inicio">
+
+        <table>
+
+            <tr>
+
+                <td>
+
+                    <!-- EXERCÍCIO 5: Imagem com atributo alt -->
+                    <img
+                        src="WhatsApp Image 2026-05-13 at 23.52.55.jpeg"
+                        alt="Foto de perfil de Ulysses Barreto"
+                    >
+
+                </td>
+
+                <td>
+
+                    <!-- EXERCÍCIO 2: Cabeçalhos h1 até h6 -->
+                    <h1 style="color: #7fff6e;">
+                        Ulysses Barreto
+                    </h1>
+
+                    <h2>
+                        Desenvolvedor Iniciante
+                    </h2>
+
+                    <h3>
+                        Estudante do Ensino Médio Técnico
+                    </h3>
+
+                    <h4>
+                        Focado em Desenvolvimento Web
+                    </h4>
+
+                    <h5>
+                        Aprendendo HTML, CSS, JavaScript e Java
+                    </h5>
+
+                    <h6>
+                        Disponível para novos aprendizados e projetos
+                    </h6>
+
+                    <!-- EXERCÍCIO 1: Parágrafo -->
+                    <p>
+                        Sou estudante e desenvolvedor iniciante apaixonado
+                        por tecnologia, programação e desenvolvimento de sistemas.
+                    </p>
+
+                    <!-- EXERCÍCIO 4: Link externo -->
+                    <a
+                        href="https://www.instagram.com/ulysses.brrt"
+                        target="_blank"                        
+                        style="color: #7fff6e;"
+                    >
+                        Meu Instagram
+                    </a>
+
+                    <br><br>
+
+                    <!-- EXERCÍCIO 4: Link interno para outra página -->
+                    <a href="trajetoria.html" 
+                        target="_blank" 
+                        style="color: #7fff6e;"
+                        >
+                        Conheça minha trajetória como desenvolvedor
+                    </a>
+
+                    </a>
+
+                </td>
+
+            </tr>
+
+        </table>
+
+    </section>
+
+    <!-- EXERCÍCIO 8: Seção com id -->
+    <section id="formacao">
+
+        <h2 style="color: #7fff6e;">
+
+            Formação
+
+        </h2>
+
+        <p>
+            Atualmente curso o 4º ano do ensino médio técnico,
+            desenvolvendo conhecimentos em programação,
+            lógica computacional e desenvolvimento web.
+        </p>
+
+    </section>
+
+    <!-- EXERCÍCIO 8: Seção com id -->
+    <section id="habilidades">
+
+        <h2 style="color: #7fff6e;">
+
+            Habilidades
+
+        </h2>
+
+        <h3>
+
+            Tecnologias que estou aprendendo
+
+        </h3>
+
+        <!-- EXERCÍCIO 3: Lista ordenada -->
+        <ol>
+
+            <li>HTML</li>
+
+            <li>CSS</li>
+
+            <li>JavaScript</li>
+
+            <li>Java</li>
+
+            <li>GitHub</li>
+
+        </ol>
+
+        <h3>
+
+            Áreas de interesse
+
+        </h3>
+
+        <!-- EXERCÍCIO 3: Lista não ordenada -->
+        <ul>
+
+            <li>Desenvolvimento Web</li>
+
+            <li>Programação Back-end</li>
+
+            <li>Banco de Dados</li>
+
+            <li>UI e UX</li>
+
+            <li>Automação</li>
+
+        </ul>
+
+    </section>
+
+    <!-- EXERCÍCIO 5: Outra imagem -->
+    <section>
+
+        <h2 style="color: #7fff6e;">
+
+            Ambiente de Trabalho
+
+        </h2>
+
+        <img
+            class="imagem-estudo"
+            src="abu-saeid-fdGTi4IcaJc-unsplash.jpg"
+            alt="Ambiente de programação"
+        >
+
+    </section>
+
+    <!-- EXERCÍCIO 8: Seção com id -->
+    <section id="experiencias">
+
+        <h2 style="color: #7fff6e;">
+
+            Experiências
+
+        </h2>
+
+        <!-- EXERCÍCIO 6: Tabela -->
+        <table>
+
+            <tr>
+
+                <th>Empresas</th>
+
+                <th>Experiências</th>
+
+                <th>Tempo</th>
+
+            </tr>
+
+            <tr>
+
+                <td>CodeTech</td>
+
+                <td>Desenvolvimento de páginas HTML e CSS</td>
+
+                <td>6 meses</td>
+
+            </tr>
+
+            <tr>
+
+                <td>WebSolutions</td>
+
+                <td>Auxílio em manutenção de sistemas</td>
+
+                <td>1 ano</td>
+
+            </tr>
+
+            <tr>
+
+                <td>DevSystem</td>
+
+                <td>Criação de pequenos projetos acadêmicos</td>
+
+                <td>8 meses</td>
+
+            </tr>
+
+        </table>
+
+    </section>
+
+    <!-- EXERCÍCIO 9: Vídeo -->
+    <section>
+
+        <h2 style="color: #7fff6e;">
+
+            Vídeo Sobre Tecnologia
+
+        </h2>
+
+        <video controls>
+
+            <source
+                src="16714-274413265_medium.mp4"
+                type="video/mp4"
+            >
+
+        </video>
+
+    </section>
+
+    <!-- EXERCÍCIO 9: Áudio -->
+    <section>
+
+        <h2 style="color: #7fff6e;">
+
+            Música de Programador
+
+        </h2>
+
+        <audio controls>
+
+            <source
+                src="Irmão da Lua, Amigo das Estrelas_spotdown.org.mp3"
+                type="audio/mpeg"
+            >
+
+        </audio>
+
+    </section>
+
+    <!-- EXERCÍCIO 8: Seção com id -->
+    <section id="contato">
+
+        <h2 style="color: #7fff6e;">
+
+            Contato
+
+        </h2>
+
+        <!-- EXERCÍCIO 7: Formulário -->
+        <form>
+
+            <!-- EXERCÍCIO 7: Campo nome -->
+            <input
+                type="text"
+                placeholder="Digite seu nome"
+            >
+
+            <br>
+
+            <!-- EXERCÍCIO 7: Campo email -->
+            <input
+                type="email"
+                placeholder="Digite seu email"
+            >
+
+            <br>
+
+            <!-- EXERCÍCIO 7: Campo mensagem -->
+            <textarea
+                placeholder="Digite sua mensagem"
+            ></textarea>
+
+            <br><br>
+
+            <!-- EXERCÍCIO 7: Botão enviar -->
+            <button type="submit">
+
+                Enviar
+
+            </button>
+
+            <!-- EXERCÍCIO 7: Botão limpar -->
+            <button type="reset">
+
+                Limpar
+
+            </button>
+
+        </form>
+
+    </section>
+
+</body>
+
+</html>
